@@ -16,16 +16,19 @@ const roleNavigation = {
     { label: 'My Service Requests', path: '/customer/service-requests', icon: 'bi-clipboard-check' },
     { label: 'Create Request', path: '/customer/service-requests/new', icon: 'bi-plus-circle' },
     { label: 'My Reviews', path: '/customer/reviews', icon: 'bi-star' },
+    { label: 'Settings', path: '/settings', icon: 'bi-gear' },
   ],
   technician: [
     { label: 'Services', path: '/services', icon: 'bi-grid' },
     { label: 'Assigned Requests', path: '/technician/service-requests', icon: 'bi-clipboard-check' },
+    { label: 'Settings', path: '/settings', icon: 'bi-gear' },
   ],
   admin: [
     { label: 'Services', path: '/services', icon: 'bi-grid' },
     { label: 'Manage Services', path: '/admin/services', icon: 'bi-sliders' },
     { label: 'Service Requests', path: '/admin/service-requests', icon: 'bi-clipboard-check' },
     { label: 'Reviews', path: '/admin/reviews', icon: 'bi-star' },
+    { label: 'Settings', path: '/settings', icon: 'bi-gear' },
   ],
 }
 

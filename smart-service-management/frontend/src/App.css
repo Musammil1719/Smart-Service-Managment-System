@@ -574,6 +574,188 @@
   border-radius: inherit;
 }
 
+.settings-page {
+  min-height: calc(100vh - 4.5rem);
+}
+
+.settings-card {
+  max-width: 48rem;
+  border-radius: 1rem;
+}
+
+.settings-theme-options {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.settings-theme-option {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1rem;
+  border: 1px solid var(--ssms-border);
+  border-radius: 0.75rem;
+  cursor: pointer;
+}
+
+.settings-theme-option:has(input:checked) {
+  border-color: var(--ssms-primary);
+  box-shadow: 0 0 0 0.15rem rgb(37 99 235 / 14%);
+}
+
+.settings-theme-option input {
+  flex: 0 0 auto;
+  accent-color: var(--ssms-primary);
+}
+
+.settings-theme-icon {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 2.5rem;
+  place-items: center;
+  color: var(--ssms-primary);
+  background: var(--bs-light);
+  border-radius: 0.75rem;
+  font-size: 1.2rem;
+}
+
+:root[data-theme='dark'] .app-main-content {
+  color: var(--ssms-text);
+}
+
+:root[data-theme='dark'] .app-main-content .text-dark,
+:root[data-theme='dark'] .app-main-content .text-secondary,
+:root[data-theme='dark'] .app-main-content .text-muted,
+:root[data-theme='dark'] .app-main-content .text-body {
+  color: var(--ssms-text) !important;
+}
+
+:root[data-theme='dark'] .app-main-content .bg-white,
+:root[data-theme='dark'] .app-main-content .bg-light {
+  color: var(--ssms-text) !important;
+  background-color: var(--bs-light) !important;
+}
+
+:root[data-theme='dark'] .app-main-content .btn-outline-secondary {
+  --bs-btn-color: #CBD5E1;
+  --bs-btn-border-color: #64748B;
+  --bs-btn-hover-color: #0B1220;
+  --bs-btn-hover-bg: #CBD5E1;
+  --bs-btn-hover-border-color: #CBD5E1;
+}
+
+:root[data-theme='dark'] .app-main-content .alert-success {
+  --bs-alert-color: #BBF7D0;
+  --bs-alert-bg: #123C2A;
+  --bs-alert-border-color: #276749;
+}
+
+:root[data-theme='dark'] .app-main-content .alert-danger {
+  --bs-alert-color: #FECACA;
+  --bs-alert-bg: #4B1D26;
+  --bs-alert-border-color: #8F3342;
+}
+
+:root[data-theme='dark'] .app-main-content .alert-warning {
+  --bs-alert-color: #FEF3C7;
+  --bs-alert-bg: #493817;
+  --bs-alert-border-color: #80621E;
+}
+
+:root[data-theme='dark'] .app-main-content .alert-info {
+  --bs-alert-color: #BAE6FD;
+  --bs-alert-bg: #123A50;
+  --bs-alert-border-color: #25617D;
+}
+
+:root[data-theme='dark'] .app-main-content .table-hover > tbody > tr:hover > * {
+  --bs-table-bg-state: #223149;
+}
+
+:root[data-theme='dark'] .app-sidebar .nav-link:not(.active):hover {
+  color: var(--ssms-text);
+  background-color: #223149;
+}
+
+:root[data-theme='dark'] .notification-item.notification-unread:hover {
+  background-color: #1D2B40;
+}
+
+:root[data-theme='dark'] .notification-status-read,
+:root[data-theme='dark'] .notification-page-icon,
+:root[data-theme='dark'] .auth-icon,
+:root[data-theme='dark'] .dashboard-icon {
+  color: #BFDBFE;
+  background-color: #1E3A5F;
+}
+
+:root[data-theme='dark'] .admin-review {
+  color: var(--ssms-text);
+  background-color: #1D2B40;
+}
+
+:root[data-theme='dark'] .ssms-login-page,
+:root[data-theme='dark'] .ssms-register-page {
+  color: var(--ssms-text);
+  background-color: var(--ssms-page);
+}
+
+:root[data-theme='dark'] .ssms-login-layout,
+:root[data-theme='dark'] .ssms-register-layout,
+:root[data-theme='dark'] .ssms-login-panel,
+:root[data-theme='dark'] .ssms-register-panel {
+  color: var(--ssms-text);
+  background-color: var(--ssms-surface);
+}
+
+:root[data-theme='dark'] .ssms-mobile-logo,
+:root[data-theme='dark'] .ssms-register-mobile-logo,
+:root[data-theme='dark'] .ssms-form-heading h2,
+:root[data-theme='dark'] .ssms-register-heading h2,
+:root[data-theme='dark'] .ssms-field label,
+:root[data-theme='dark'] .ssms-register-field label,
+:root[data-theme='dark'] .ssms-input-wrap input,
+:root[data-theme='dark'] .ssms-register-input-wrap input,
+:root[data-theme='dark'] .ssms-register-input-wrap select {
+  color: var(--ssms-text);
+}
+
+:root[data-theme='dark'] .ssms-form-heading > p:last-child,
+:root[data-theme='dark'] .ssms-register-heading > p:last-child,
+:root[data-theme='dark'] .ssms-register-prompt,
+:root[data-theme='dark'] .ssms-register-login-prompt,
+:root[data-theme='dark'] .ssms-security-note,
+:root[data-theme='dark'] .ssms-register-security,
+:root[data-theme='dark'] .ssms-register-help {
+  color: var(--ssms-muted);
+}
+
+:root[data-theme='dark'] .ssms-register-login-prompt a,
+:root[data-theme='dark'] .ssms-register-kicker,
+:root[data-theme='dark'] .ssms-form-kicker {
+  color: #7DD3FC;
+}
+
+:root[data-theme='dark'] .ssms-input-wrap,
+:root[data-theme='dark'] .ssms-register-input-wrap {
+  border-color: var(--ssms-border);
+  background-color: #0F1A2B;
+}
+
+:root[data-theme='dark'] .ssms-input-wrap:focus-within,
+:root[data-theme='dark'] .ssms-register-input-wrap:focus-within {
+  background-color: #0F1A2B;
+}
+
+:root[data-theme='dark'] .ssms-login-page .ssms-login-layout,
+:root[data-theme='dark'] .ssms-register-page .ssms-register-layout {
+  box-shadow: 0 24px 80px rgb(0 0 0 / 35%);
+}
+
 .app-main-content img,
 .app-main-content svg {
   max-width: 100%;

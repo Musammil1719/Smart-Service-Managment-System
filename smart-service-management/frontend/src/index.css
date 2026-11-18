@@ -27,6 +27,31 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ssms-page: #0B1220;
+  --ssms-sidebar: #111C2E;
+  --ssms-surface: #162338;
+  --ssms-primary: #3B82F6;
+  --ssms-primary-hover: #60A5FA;
+  --ssms-text: #F1F5F9;
+  --ssms-muted: #A7B4C7;
+  --ssms-border: #33445D;
+  --ssms-shadow: 0 0.125rem 0.65rem rgb(0 0 0 / 22%);
+  --bs-primary-rgb: 59, 130, 246;
+  --bs-body-color: var(--ssms-text);
+  --bs-body-bg: var(--ssms-page);
+  --bs-border-color: var(--ssms-border);
+  --bs-light: #1D2B40;
+  --bs-light-rgb: 29, 43, 64;
+  --bs-link-color: #93C5FD;
+  --bs-link-hover-color: #BFDBFE;
+  --bs-secondary-color: var(--ssms-muted);
+  --bs-secondary-bg: #1D2B40;
+  --bs-tertiary-bg: #223149;
+  --bs-emphasis-color: #F8FAFC;
+}
+
 * {
   box-sizing: border-box;
 }

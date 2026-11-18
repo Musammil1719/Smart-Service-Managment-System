@@ -23,6 +23,7 @@ import AssignedRequestDetails from './pages/technician/AssignedRequestDetails'
 import AssignedRequests from './pages/technician/AssignedRequests'
 import TechnicianDashboard from './pages/technician/TechnicianDashboard'
 import Unauthorized from './pages/Unauthorized'
+import Settings from './pages/Settings'
 import './App.css'
 
 const dashboardPaths = {
@@ -85,6 +86,7 @@ function AppRoutes() {
           <Route element={<ProtectedRoute allowedRoles={['customer', 'technician', 'admin']} />}>
             <Route path="/services" element={<Services />} />
             <Route path="/notifications" element={<Notifications />} />
+            <Route path="/settings" element={<Settings />} />
           </Route>
           <Route path="*" element={<HomeRedirect />} />
         </Routes>
